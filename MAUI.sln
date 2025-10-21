@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33815.320
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MAUI", "MAUI.vcxproj", "{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Test Client", "..\Test Client\Test Client.vcxproj", "{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC} = {1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Debug|ARM64.Build.0 = Debug|ARM64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Debug|x64.ActiveCfg = Debug|x64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Debug|x64.Build.0 = Debug|x64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Release|ARM64.ActiveCfg = Release|ARM64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Release|ARM64.Build.0 = Release|ARM64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Release|x64.ActiveCfg = Release|x64
+		{1D2509D1-DD64-4B1C-9B31-715ACB0BBEDC}.Release|x64.Build.0 = Release|x64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Debug|ARM64.Build.0 = Debug|ARM64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Debug|x64.ActiveCfg = Debug|x64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Debug|x64.Build.0 = Debug|x64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Release|ARM64.ActiveCfg = Release|ARM64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Release|ARM64.Build.0 = Release|ARM64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Release|x64.ActiveCfg = Release|x64
+		{BB1CF72C-53D5-4C81-AF16-51A48CBFB37E}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22C3CC12-2AF2-438F-831A-DBE13EC0EFE2}
+	EndGlobalSection
+EndGlobal
